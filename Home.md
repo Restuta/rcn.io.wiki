@@ -1,3 +1,3 @@
-Welcome to the <http://rcn.io> dev wiki!
+Welcome to the [rcn.io](http://rcn.io) dev wiki!
 
 [[How to use Issues]]
