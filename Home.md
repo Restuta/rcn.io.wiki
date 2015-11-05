@@ -1,3 +1,3 @@
-Welcome to the team-calendar wiki!
+Welcome to the <http://rcn.io> dev wiki!
 
 [[How to use Issues]]
